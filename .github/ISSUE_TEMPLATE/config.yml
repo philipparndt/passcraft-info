@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Anleitung
+    url: https://github.com/philipparndt/passcraft-info/blob/main/ANLEITUNG.md
+    about: Einrichtung, AutoFill, Sync, Teilen und häufige Fragen.
+  - name: Datenschutz
+    url: https://github.com/philipparndt/passcraft-info/blob/main/PRIVACY.md
+    about: Passcraft sammelt keine Daten. Die ganze Erklärung steht hier.

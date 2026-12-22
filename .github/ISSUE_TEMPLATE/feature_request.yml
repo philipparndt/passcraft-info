@@ -1,0 +1,17 @@
+name: Idee oder Wunsch
+description: Vorschlag für Passcraft
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschst du dir?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Was würde es verbessern?
+      description: >
+        Was ist heute umständlich oder fehlt? Das Problem zu kennen hilft meist
+        mehr als die vorgeschlagene Lösung.

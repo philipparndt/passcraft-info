@@ -1,0 +1,61 @@
+name: Fehler melden
+description: Etwas in Passcraft funktioniert nicht
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden!
+
+        **Dieser Tracker ist öffentlich.** Bitte nie Passwörter, deinen Secret Key,
+        das Emergency Kit oder Bildschirmfotos mit echten Einträgen anhängen.
+        Schwärze Titel, Benutzernamen und Websites, bevor du ein Bild hochlädst.
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du erwartet, und was ist stattdessen passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Wie lässt es sich nachstellen?
+      placeholder: |
+        1. Neuer Eintrag → Login
+        2. ...
+        3. Der Fehler tritt auf
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Wo ist es passiert?
+      options:
+        - iPhone
+        - iPad
+        - Mac
+        - AutoFill
+        - Safari-Erweiterung
+        - Sync zwischen Geräten
+        - Geteilter Tresor
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Gerät und Systemversion
+      placeholder: "iPhone 16 Pro, iOS 26.2 – oder MacBook Air M3, macOS 26.2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Passcraft-Version
+      description: Einstellungen → Erweitert → Diagnoseprotokoll.
+      placeholder: "1.0 (120)"
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Bestätigung
+      options:
+        - label: Mein Bericht enthält keine Passwörter, keinen Secret Key und keine echten Einträge.
+          required: true
